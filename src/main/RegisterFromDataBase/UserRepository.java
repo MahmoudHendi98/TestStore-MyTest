@@ -21,8 +21,10 @@ public class UserRepository {
 
         if (rs.next()) {
 
-            String firstName = rs.getString("contactFirstName");
-            String lastName  = rs.getString("contactLastName");
+            //String firstName = rs.getString("contactFirstName");
+            //String lastName  = rs.getString("contactLastName");
+        	String firstName = rs.getString("contactFirstName").trim().replaceAll("[^a-zA-Z0-9]", "");
+        	String lastName  = rs.getString("contactLastName").trim().replaceAll("[^a-zA-Z0-9]", "");
             String phone     = rs.getString("phone");
 
             // Generate unique values to avoid duplicate registration errors

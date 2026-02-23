@@ -1,8 +1,13 @@
-package main;
+package main.Tests;
 
 import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
+
+import main.Data.BaseTest;
+import main.Data.TestData;
+import main.Pages.HomePage;
+
 
 /*
 import main.BaseTest;

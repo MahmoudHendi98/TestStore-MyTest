@@ -1,7 +1,11 @@
-package main;
+package main.Tests;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
+
+import main.Data.BaseTest;
+import main.Data.TestData;
+import main.Pages.LoginPage;
 
 /*
 import main.BaseTest;

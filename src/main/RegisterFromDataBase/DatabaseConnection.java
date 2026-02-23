@@ -7,7 +7,7 @@ public class DatabaseConnection {
 
 	// Database connection details for classicmodels
 
-	private static final String URL = "jdbc:mysql://localhost:3306/testdb";
+	private static final String URL = "jdbc:mysql://localhost:3306/classicmodels";
 	private static final String USER = "root";
 	private static final String PASSWORD = "Password";
 	

@@ -1,13 +1,14 @@
-package main;
+package main.Data;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
-import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-
-import jdk.jfr.Enabled;
-
 import java.time.Duration;
+
+
+//import org.testng.annotations.AfterMethod;
+//import jdk.jfr.Enabled;
+
 
 
 

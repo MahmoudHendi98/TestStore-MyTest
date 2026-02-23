@@ -1,4 +1,4 @@
-package main;
+package main.Pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -28,5 +28,9 @@ public class LoginPage {
         driver.findElement(passwordField).sendKeys(password);
         driver.findElement(loginButton).click();
     }
+    
+    
 
 }
+
+

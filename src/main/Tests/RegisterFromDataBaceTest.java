@@ -1,10 +1,12 @@
-package main.RegisterFromDataBase;
+package main.Tests;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import main.BaseTest;
-import main.HomePage;
+import main.Data.BaseTest;
+import main.Pages.HomePage;
+import main.RegisterFromDataBase.UserModel;
+import main.RegisterFromDataBase.UserRepository;
 
 public class RegisterFromDataBaceTest extends BaseTest {
 

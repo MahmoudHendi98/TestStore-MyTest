@@ -1,4 +1,4 @@
-package main;
+package main.Pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -37,11 +37,24 @@ public class HomePage {
 
 	    // ===== Actions =====
 
-	    public void openSignupPage() {
-	        driver.findElement(loginRegisterLink).click();
-	        driver.findElement(continueButton).click();
-	    }
-
+		
+		  public void openSignupPage() { driver.findElement(loginRegisterLink).click();
+		  driver.findElement(continueButton).click(); }
+		 
+	    
+		/*
+		 * public void openSignupPage() {
+		 * 
+		 * WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		 * 
+		 * WebElement link =
+		 * wait.until(ExpectedConditions.elementToBeClickable(loginRegisterLink));
+		 * link.click();
+		 * 
+		 * WebElement continueBtn =
+		 * wait.until(ExpectedConditions.elementToBeClickable(continueButton));
+		 * continueBtn.click(); }
+		 */
 	    public void registerUser(String firstName, String lastName, String email, String loginName, String password) throws InterruptedException {
 	        driver.findElement(firstNameField).sendKeys(firstName);
 	        driver.findElement(lastNameField).sendKeys(lastName);
